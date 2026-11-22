@@ -8,5 +8,5 @@ import (
 
 type Middleware struct {
 	Logger *slog.Logger
-	DB     repository.Database
+	DB     repository.Repository
 }
